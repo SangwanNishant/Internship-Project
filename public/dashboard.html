@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Intern Portal - Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <!-- Header -->
+        <header class="dashboard-header">
+            <div class="header-content">
+                <h1>Intern Portal</h1>
+                <div class="header-actions">
+                    <button class="nav-btn" onclick="showSection('dashboard')">Dashboard</button>
+                    <button class="nav-btn" onclick="showSection('leaderboard')">Leaderboard</button>
+                    <button class="logout-btn" onclick="logout()">Logout</button>
+                </div>
+            </div>
+        </header>
+        
+        <!-- Dashboard Section -->
+        <div id="dashboard-section" class="section active">
+            <div class="dashboard-content">
+                <!-- Welcome Card -->
+                <div class="welcome-card">
+                    <h2 id="intern-name">Loading...</h2>
+                    <p>Welcome back to your fundraising dashboard!</p>
+                </div>
+                
+                <!-- Stats Grid -->
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-icon">💰</div>
+                        <div class="stat-info">
+                            <h3 id="donations-raised">$0</h3>
+                            <p>Total Donations Raised</p>
+                        </div>
+                    </div>
+                    
+                    <div class="stat-card">
+                        <div class="stat-icon">🔗</div>
+                        <div class="stat-info">
+                            <h3 id="referral-code">Loading...</h3>
+                            <p>Your Referral Code</p>
+                        </div>
+                    </div>
+                    
+                    <div class="stat-card">
+                        <div class="stat-icon">📅</div>
+                        <div class="stat-info">
+                            <h3 id="join-date">Loading...</h3>
+                            <p>Member Since</p>
+                        </div>
+                    </div>
+                    
+                    <div class="stat-card">
+                        <div class="stat-icon">🏆</div>
+                        <div class="stat-info">
+                            <h3 id="rewards-count">0</h3>
+                            <p>Rewards Unlocked</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Rewards Section -->
+                <div class="rewards-section">
+                    <h3>Rewards & Achievements</h3>
+                    <div class="rewards-grid" id="rewards-grid">
+                        <!-- Rewards will be populated by JavaScript -->
+                    </div>
+                </div>
+                
+                <!-- Progress Section -->
+                <div class="progress-section">
+                    <h3>Progress to Next Reward</h3>
+                    <div class="progress-card">
+                        <div class="progress-info">
+                            <span>Legend Status</span>
+                            <span id="progress-amount">$2,450 / $5,000</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" id="progress-fill"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Leaderboard Section -->
+        <div id="leaderboard-section" class="section">
+            <div class="leaderboard-content">
+                <h2>Fundraising Leaderboard</h2>
+                <div class="leaderboard-table">
+                    <div class="table-header">
+                        <span>Rank</span>
+                        <span>Name</span>
+                        <span>Amount Raised</span>
+                        <span>Referral Code</span>
+                    </div>
+                    <div class="table-body" id="leaderboard-body">
+                        <!-- Leaderboard data will be populated by JavaScript -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="dashboard.js"></script>
+</body>
+</html>
